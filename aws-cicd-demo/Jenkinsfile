@@ -2,7 +2,7 @@ pipeline {
   agent any
 
   environment {
-    IMAGE     = "YOUR_DOCKERHUB_USERNAME/aws-demo-app"
+    IMAGE     = "bharath61202/aws-demo-app"
     DOCKERHUB = credentials('dockerhub-creds')
   }
 
